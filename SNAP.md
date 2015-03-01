@@ -4,7 +4,7 @@
 
 //--------------compiling error-----------
 
-/usr/bin/ld: /home/langdead/Downloads/gtest/gtest_build//libgtest.a(gtest-all.cc.o): undefined reference to symbol 'pthread_key_delete@@GLIBC_2.2.5'
+/usr/bin/ld: /your_gest_build_path//libgtest.a(gtest-all.cc.o): undefined reference to symbol 'pthread_key_delete@@GLIBC_2.2.5'
 /lib/x86_64-linux-gnu/libpthread.so.0: error adding symbols: DSO missing from command line
 collect2: error: ld returned 1 exit status
 make: *** [run-all-tests] Error 1

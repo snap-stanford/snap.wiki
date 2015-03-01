@@ -11,7 +11,9 @@ make: *** [run-all-tests] Error 1
 
 //--------------sollution-----------------
 
-adding " -lpthread" to snap/run/Makefile, and execute `make run` again.
+adding ` -lpthread` to the line `LIBS += -lgtest` in snap/test/Makefile, and execute `make run` again.
+
+REF: http://stackoverflow.com/questions/25617839/undefined-reference-to-symbol-pthread-key-deleteglibc-2-2-5
 
 My local example command:
 

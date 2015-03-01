@@ -12,5 +12,6 @@ make: *** [run-all-tests] Error 1
 //--------------sollution-----------------
 
 adding " -lpthread" to snap/run/Makefile, and execute make run again.
-Example
+
+My local example command:
 */snap/test$ `LDFLAGS=-L/your_gtest_build_path/ CXXFLAGS=-I/your_gtest_path//include make run`
